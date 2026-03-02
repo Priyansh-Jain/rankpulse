@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Main Pages -->
+  <url>
+    <loc>https://rankpulse.io/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://rankpulse.io/tools/serp-checker</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Hub Pages -->
+  <url>
+    <loc>https://rankpulse.io/glossary</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rankpulse.io/compare</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rankpulse.io/examples</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rankpulse.io/integrations</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rankpulse.io/best</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Glossary Terms -->
+  <url><loc>https://rankpulse.io/glossary/serp</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/datacenter</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/consensus-ranking</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/datacenter-spread</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/featured-snippet</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/local-pack</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/rank-volatility</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/organic-results</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/crawl-budget</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/indexing</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/serp-features</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/keyword-cannibalization</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/algorithm-update</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/internal-linking</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/googlebot</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/glossary/knowledge-panel</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Comparison Pages -->
+  <url><loc>https://rankpulse.io/compare/rankpulse-vs-semrush</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/compare/rankpulse-vs-ahrefs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/compare/rankpulse-vs-serpwatcher</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/compare/rankpulse-vs-accuranker</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Example Pages -->
+  <url><loc>https://rankpulse.io/examples/ecommerce-product-rank-tracking</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/examples/saas-content-marketing-tracking</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/examples/local-seo-multi-location-tracking</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/examples/algorithm-update-impact-analysis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/examples/competitive-serp-analysis</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/examples/international-seo-datacenter-targeting</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/examples/ai-overview-impact-tracking</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/examples/technical-seo-indexing-monitoring</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Integration Pages -->
+  <url><loc>https://rankpulse.io/integrations/google-analytics</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/integrations/google-data-studio</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/integrations/slack</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/integrations/zapier</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/integrations/google-search-console</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/integrations/ahrefs</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Curation/Best Pages -->
+  <url><loc>https://rankpulse.io/best/best-rank-tracking-tools</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/best/best-serp-analysis-tools</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Persona Pages -->
+  <url>
+    <loc>https://rankpulse.io/for</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url><loc>https://rankpulse.io/for/agencies</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/for/ecommerce</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/for/saas</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/for/local-business</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://rankpulse.io/for/enterprise</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+</urlset>

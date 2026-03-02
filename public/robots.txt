@@ -1,0 +1,22 @@
+# RankPulse robots.txt
+User-agent: *
+
+# Allow all public pages
+Allow: /
+Allow: /glossary
+Allow: /glossary/*
+Allow: /compare
+Allow: /compare/*
+Allow: /tools/*
+
+# Block authenticated app pages from indexing
+Disallow: /app/
+Disallow: /app/*
+Disallow: /login
+Disallow: /dashboard
+
+# Block API endpoints if they exist
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://rankpulse.io/sitemap.xml
